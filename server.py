@@ -10,7 +10,8 @@ from urllib.parse import parse_qs, urlparse
 from db import get_connection, init_db
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-STATIC_DIR = os.path.join(BASE_DIR, "static")
+PUBLIC_DIR = os.path.join(BASE_DIR, "public")
+STATIC_DIR = os.path.join(PUBLIC_DIR, "static")
 
 CATERING_TIERS = {
     "none": {"label": "Venue & Facilities Only (Self / Outside Catering)", "per_plate": 0},
@@ -107,7 +108,7 @@ class ConventionHandler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def _serve_404(self):
-        not_found_path = os.path.join(STATIC_DIR, "404.html")
+        not_found_path = os.path.join(PUBLIC_DIR, "404.html")
         if os.path.isfile(not_found_path):
             return self._serve_file(not_found_path, status_code=404)
         self.send_error(404, "Page not found")
@@ -118,7 +119,7 @@ class ConventionHandler(BaseHTTPRequestHandler):
         qs = parse_qs(parsed.query)
 
         if path == "/" or path == "/index.html":
-            return self._serve_file(os.path.join(STATIC_DIR, "index.html"))
+            return self._serve_file(os.path.join(PUBLIC_DIR, "index.html"))
 
         if path.startswith("/static/"):
             rel = path[len("/static/"):].lstrip("/\\")

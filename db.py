@@ -1,9 +1,14 @@
 import json
 import os
 import sqlite3
+import tempfile
 from datetime import date, timedelta
 
-DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "convention.db")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+if os.environ.get("VERCEL") or not os.access(BASE_DIR, os.W_OK):
+    DB_PATH = os.path.join(tempfile.gettempdir(), "convention.db")
+else:
+    DB_PATH = os.path.join(BASE_DIR, "convention.db")
 
 
 def get_connection():
