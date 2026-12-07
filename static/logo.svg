@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="A Conventions Royal Crest Logo">
+  <defs>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d2f85"/>
+      <stop offset="100%" stop-color="#101b52"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0c975"/>
+      <stop offset="50%" stop-color="#d4a24c"/>
+      <stop offset="100%" stop-color="#b47e28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Plaque Background -->
+  <path d="M28 12 H332 L352 38 V188 C352 200 342 210 330 210 H30 C18 210 8 200 8 188 V38 Z"
+        fill="url(#navyGrad)" stroke="url(#goldGrad)" stroke-width="5"/>
+
+  <!-- Left & Right Golden Filigree Scrollwork -->
+  <g fill="none" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round">
+    <!-- Left -->
+    <path d="M132 70 C105 55, 82 65, 88 84 C93 97, 112 94, 108 81"/>
+    <path d="M132 95 C96 90, 62 112, 54 90 C48 75, 65 65, 76 76"/>
+    <path d="M136 118 C95 126, 56 126, 40 106 C30 93, 40 78, 52 84"/>
+    <circle cx="48" cy="108" r="3" fill="#f0c975" stroke="none"/>
+    <circle cx="102" cy="112" r="2.5" fill="#f0c975" stroke="none"/>
+    <!-- Right -->
+    <path d="M228 70 C255 55, 278 65, 272 84 C267 97, 248 94, 252 81"/>
+    <path d="M228 95 C264 90, 298 112, 306 90 C312 75, 295 65, 284 76"/>
+    <path d="M224 118 C265 126, 304 126, 320 106 C330 93, 320 78, 308 84"/>
+    <circle cx="312" cy="108" r="3" fill="#f0c975" stroke="none"/>
+    <circle cx="258" cy="112" r="2.5" fill="#f0c975" stroke="none"/>
+  </g>
+
+  <!-- Crown -->
+  <path d="M148 44 L154 24 L170 36 L180 18 L190 36 L206 24 L212 44 Z" fill="url(#goldGrad)"/>
+  <circle cx="154" cy="22" r="3" fill="#f0c975"/>
+  <circle cx="180" cy="16" r="3.5" fill="#f0c975"/>
+  <circle cx="206" cy="22" r="3" fill="#f0c975"/>
+
+  <!-- Central Crest Shield -->
+  <path d="M134 50 H226 V98 C226 124 180 144 180 144 C180 144 134 124 134 98 Z"
+        fill="#132161" stroke="url(#goldGrad)" stroke-width="5"/>
+
+  <!-- Sunburst Rays Inside Shield -->
+  <g stroke="#e3b662" stroke-width="2" opacity="0.85" stroke-linecap="round">
+    <line x1="180" y1="58" x2="180" y2="70"/>
+    <line x1="154" y1="64" x2="163" y2="74"/>
+    <line x1="206" y1="64" x2="197" y2="74"/>
+    <line x1="142" y1="84" x2="155" y2="87"/>
+    <line x1="218" y1="84" x2="205" y2="87"/>
+    <line x1="145" y1="106" x2="158" y2="102"/>
+    <line x1="215" y1="106" x2="202" y2="102"/>
+    <line x1="160" y1="124" x2="168" y2="114"/>
+    <line x1="200" y1="124" x2="192" y2="114"/>
+  </g>
+
+  <!-- Bold Ivory Serif A -->
+  <text x="180" y="118" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="64" fill="#ffffff">A</text>
+
+  <!-- Wordmark -->
+  <text x="180" y="182" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="31" letter-spacing="3.5" fill="#ffffff">CONVENTIONS</text>
+
+  <!-- Gold Divider Flourishes -->
+  <line x1="36" y1="195" x2="128" y2="195" stroke="url(#goldGrad)" stroke-width="2"/>
+  <line x1="232" y1="195" x2="324" y2="195" stroke="url(#goldGrad)" stroke-width="2"/>
+  <circle cx="180" cy="195" r="3" fill="#f0c975"/>
+</svg>
